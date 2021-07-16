@@ -22,7 +22,7 @@ Preference seems to be toward multi-day conf. At least two days.
 
 Devise two or more different conference tracks: novices over here, intermediary/advanced over there etc.
 
-Obtain recording equipment.
+Book facilities. Rent projectors. Obtain recording equipment. Negotiate the DJs and the road crew.
 
 ## Content
 
