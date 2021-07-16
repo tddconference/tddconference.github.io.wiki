@@ -26,7 +26,7 @@ Book the in situ facilities. Rent projectors. Obtain recording equipment. Negoti
 
 ## Content
 
-Preference given to practical, hands-on sessions. Live coding, live diagramming, pair/mob programming. Tackling real life projects and challenges. Giving attendees close look into how advanced TDD practitioners work day in/day out. Demystify TDD as mush as possible.
+Preference given to practical, hands-on sessions. Live coding, live diagramming, pair/mob programming. Tackling real life projects and challenges. Giving attendees a closer look into how advanced TDD practitioners work day in/day out. Demystify TDD as mush as possible.
 
 ## Diversity
 
