@@ -42,9 +42,9 @@ The talk must not be longer than 1 hour. It could be as short as 5 minutes.
 
 The talk should be focused on exposing a real life problem (some non-contrived design/coding challenge) and then demonstrating how that problem/challenge gets resolved using TDD.
 
-Speakers should be agreeable to be interrupted during their talk should participating audience members have a question or feel they could contribute to the solution. That arrangement may jeopardize the planned session, but the preference is given to interaction over passive participation.
+Speakers should be agreeable to be interrupted during their talk should participating audience members have a question or feel they could contribute to the solution. That arrangement may jeopardize the planned session, robbing the speaker of the planned time, but the preference is given to interaction over passive participation.
 
-
+"Everyone has a plan until they get punched in the face!" -Mike Tyson
 
 
 
