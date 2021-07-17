@@ -31,3 +31,22 @@ Preference given to practical, hands-on sessions. Live coding, live diagramming,
 ## Diversity
 
 All-inclusive. Prefer to have representatives from all corners of the world, all walks of life, all ages, etc.
+
+## Call for talks
+
+We encourage all TDD practitioners to consider submitting a proposal for a conference talk.
+
+### Minimum requirements
+
+The talk must not be longer than 1 hour. It could be as short as 5 minutes.
+
+The talk should be focused on exposing a real life problem (some non-contrived design/coding challenge) and then demonstrating how that problem/challenge gets resolved using TDD.
+
+Speakers should be agreeable to be interrupted during their talk should participating audience members have a question or feel they could contribute to the solution. That arrangement may jeopardize the planned session, but the preference is given to interaction over passive participation.
+
+
+
+
+
+
+
