@@ -34,7 +34,7 @@ All-inclusive. Prefer to have representatives from all corners of the world, all
 
 ## Call for talks
 
-We encourage all TDD practitioners to consider submitting a proposal for a conference talk.
+We encourage all TDD practitioners to consider submitting a proposal for a conference talk. Send your proposals to tddconference@gmail.com
 
 ### Minimum requirements
 
