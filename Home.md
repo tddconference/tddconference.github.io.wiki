@@ -2,35 +2,77 @@
 
 Went well, few minor tech glitches, no biggie. Speakers were absolutely awesome, without exception!
 
-Audience was one of the best on record! Excellent banter in the live comments. A dream come true.
+Audience was one of the best on record! (Almost 2000 registrations, about 400 peak attendance, don't know how many unique.) Excellent banter in the live comments, including from our speakers but also many others. A dream come true.
 
 # Next conference -- TDD Conf 2022
 
 ## Location?
 
-Preference given to Western Europe (cheaper places, such as Portugal or Czech Republic). Malta is also a consideration.
+Preference given to Western Europe, as the timezone makes the conference time reasonable for most of the world. It's also close to a lot of our organizers and probably speakers. Cheaper places, such as Portugal, Czech Republic, and Malta would also be preferred.
+
+Should also have an online stream, i.e., hybrid format. StreamYard worked great for online. Someone should be in the/each room, monitoring the online version for questions from the audience, at least during Q&A, and maybe important comments during the presentation (like "we can't hear you").
+
+## Dates
+
+Sometime when it's neither bad weather nor tourist season (meaning high prices), wherever we decide to have it. Not conflicting with major family-gathering holidays in any country likely to have major attendance, or the conf location. However, we could take advantage of holidays that are more _minor_, but people still have time off for, for either the conf itself or travel.
 
 ## Prerequisites
 
-If congregating in person, COVID-19 proof of full vaccination/immunization is non-negotiable. Must have if intending to attend.
+If congregating in person, COVID-19 proof of full vaccination/immunization is non-negotiable. Must have if intending to attend in person.
 
 ## Duration
 
-Preference seems to be toward multi-day conf. At least two days.
+Preference seems to be toward multi-day conf. At least two days. Alternately or additionally, multi-stream, if we have enough content.
+
+Each day should be held down to a reasonable number of hours, like nine or so, including the lunch break.
+
+If we're gathering in person, there should be enough break between all talks (15+ minutes) to allow for a good Hallway Track. Otherwise, still enough to be able to grab a sandwich, hit the bathroom, etc., like maybe 10+ minutes.
+
+Talks should be a reasonably consistent length; exceptions could be made for a major plenary keynote, and/or lightning talks (which could be grouped together into one or two regular timeslots).
 
 ## Logistics
 
-Devise two or more different conference tracks: novices over here, intermediary/advanced over there etc.
+Devise two or more different conference tracks: novices over here, intermediary/advanced over there etc. (If not different rooms/streams, at least talks should be tagged with a level, and we should have enough novice-level stuff that they can get good value out of the conf.)
 
-Book the in situ facilities. Rent projectors. Obtain recording equipment. Negotiate the DJs and the road crew.
+Book the in situ facilities. Rent projectors. Obtain recording equipment. Negotiate the DJs and the road crew. Remove the brown M&Ms. ;-)
 
 ## Content
 
 Preference given to practical, hands-on sessions. Live coding, live diagramming, pair/mob programming. Tackling real life projects and challenges. Giving attendees a closer look into how advanced TDD practitioners work day in/day out. Demystify TDD as much as possible.
 
-## Diversity
+## Speakers
 
-All-inclusive. Prefer to have representatives from all corners of the world, all walks of life, all ages, etc.
+### Diversity
+
+All-inclusive. Prefer to have representatives from all corners of the world, all walks of life, all ages, etc. Try to reach out specifically to women and minorities (relative to the dev industry, not any given nation or world population).
+
+### Perks
+
+- Swag? T-shirts, stickers, something more unique, maybe something especially appropriate (like what, I don't know)?
+
+- Would be nice to have a dinner or party or whatever for just the speakers and organizers. Maybe a tour of the city, or trip to some landmark that takes a while to tour. (E.g., DevConf Poland had a trip to a famous salt mine, now a tourist landmark.)
+
+- Would be great to get enough corporate sponsorship to pay for airfare and lodging!
+
+## Attendees
+
+Need to reach out to junior devs who might not have heard of TDD, or why they should GAF about it.
+
+Again, try to reach out to women and minorities; probably best achieved via contacting organizations of such devs, or general dev orgs in countries with large populations of dev-industry minorities.
+
+## Other Activities
+
+- Workshops? Maybe an "Intro to TDD" workshop for newbies, _before_ the conf, and some workshops _after_ to practice some advanced techniques spoken about?
+
+- Party?
+
+- Prize drawing?
+
+## Funding
+
+- We want to keep ticket prices low. Maybe not free (at least for in-person), as that encourages people to sign up but blow it off and skew our numbers, but single or double digits dollars/euros.  If multi-day, and/or we have workshops, might have separate pricing for days, specific workshops, etc.
+
+- Corporate sponsorships! Chase companies that talk big about software quality. Software quality consultancies, or consultancies with reputations for quality.
 
 ## Call for talks
 
