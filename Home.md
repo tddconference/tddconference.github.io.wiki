@@ -18,10 +18,6 @@ Sometime when it's neither bad weather nor tourist season (meaning high prices),
 
 ## Prerequisites
 
-NO requirement for prior speaking experience!
-
-Speakers should ideally be available for the entire conference, not just "drive-by" (arrive, speak, leave).
-
 At least 5-10 minutes reserved at the end for live Q&A if at all possible.
 
 Speakers MUST END ON TIME.  (Reserving Q&A time helps with this.)  We should have some system in place to ensure that speakers know that their time is running out, and cut them off if they run over too much.  A minute or two over, we can deal with.  Much more than that, though, is disrespectful to not only their own audience, but also the further speakers and their audiences, by cutting into their between-talks time, and can even ripple down the schedule if it causes the _next_ speaker to start late.  (Been there, had to rush my talk to avoid doing that.)
@@ -30,7 +26,7 @@ Speakers MUST END ON TIME.  (Reserving Q&A time helps with this.)  We should hav
 
 COVID-19 proof of full vaccination/immunization is non-negotiable. Must have if intending to attend in person.
 
-No pre-recorded talks.  If we have multiple tracks, people will at least have another alternative (or more).  We _could_ possibly have backup speakers, or some kind of activity, ready to fill in for speakers who suddenly can't make it (come down sick, emergency at home, etc.), or have extreme technical difficulties.  If we absolutely have to leave a timeslot empty, if it's in-person that's another opportunity for Hallway Track, so not that big a deal.
+No pre-recorded talks.  If a speaker suddenly can't do it, but we have multiple tracks, people will at least have another alternative (or more).  We _could_ possibly have backup speakers, or some kind of activity, ready to fill in for speakers who suddenly can't make it (come down sick, emergency at home, etc.), or have extreme technical difficulties.  If we absolutely have to leave a timeslot empty, if it's in-person that's another opportunity for Hallway Track, so not that big a deal.
 
 ### If we have it online
 
@@ -57,6 +53,10 @@ Book the in situ facilities. Rent projectors. Obtain recording equipment. Negoti
 Preference given to practical, hands-on sessions. Live coding, live diagramming, pair/mob programming. Tackling real life projects and challenges. Giving attendees a closer look into how advanced TDD practitioners work day in/day out. Demystify TDD as much as possible.
 
 ## Speakers
+
+NO requirement for prior speaking experience!
+
+Speakers should ideally be available for the entire conference, not just "drive-by" (arrive, speak, leave).
 
 ### Diversity
 
