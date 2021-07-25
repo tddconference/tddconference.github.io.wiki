@@ -18,7 +18,23 @@ Sometime when it's neither bad weather nor tourist season (meaning high prices),
 
 ## Prerequisites
 
-If congregating in person, COVID-19 proof of full vaccination/immunization is non-negotiable. Must have if intending to attend in person.
+NO requirement for prior speaking experience!
+
+Speakers should ideally be available for the entire conference, not just "drive-by" (arrive, speak, leave).
+
+At least 5-10 minutes reserved at the end for live Q&A if at all possible.
+
+Speakers MUST END ON TIME.  (Reserving Q&A time helps with this.)  We should have some system in place to ensure that speakers know that their time is running out, and cut them off if they run over too much.  A minute or two over, we can deal with.  Much more than that, though, is disrespectful to not only their own audience, but also the further speakers and their audiences, by cutting into their between-talks time, and can even ripple down the schedule if it causes the _next_ speaker to start late.  (Been there, had to rush my talk to avoid doing that.)
+
+### If we have it in person
+
+COVID-19 proof of full vaccination/immunization is non-negotiable. Must have if intending to attend in person.
+
+No pre-recorded talks.  If we have multiple tracks, people will at least have another alternative (or more).  We _could_ possibly have backup speakers, or some kind of activity, ready to fill in for speakers who suddenly can't make it (come down sick, emergency at home, etc.), or have extreme technical difficulties.  If we absolutely have to leave a timeslot empty, if it's in-person that's another opportunity for Hallway Track, so not that big a deal.
+
+### If we have it online
+
+_Planning_ to do a pre-recorded talk is strongly discouraged, but having a pre-recorded version _available_ to the organizers in case the presenter has sudden technical difficulties or whatever, is _encouraged_.  In either case, the speaker must still do live Q&A afterward if at all practical, even if they're limited to the text-chat.  (This will also discourage just blowing it off for minor difficulties.)
 
 ## Duration
 
