@@ -92,6 +92,8 @@ All-inclusive. Prefer to have representatives from all corners of the world, all
 
 - Would be great to get enough corporate sponsorship (and maybe ticket sales?) to pay for airfare and lodging!
 
+- If space and budget allow, a "speaker ready room" (maybe even with snacks and such?) would be nice.
+
 ## Attendees
 
 COVID-19 proof of full vaccination/immunization is non-negotiable. Must have if intending to attend in person. (*Maybe* substitute negative test from within the prior week?) Should still mask and distance. Applies to speakers too, and even organizers. All this is ass-u-me'ing the pandemic is still a thing.
