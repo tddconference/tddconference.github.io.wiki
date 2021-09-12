@@ -1,6 +1,6 @@
-# Review of the first conference
+# Review of the first conference (2021)
 
-Went well, few minor tech glitches, no biggie. Speakers were absolutely awesome, without exception!
+Went well, few minor tech glitches, no biggie. Speakers were absolutely awesome, without exception! Amazingly good and smooth conference, considering how few of us had any experience in organizing conferences before.
 
 Audience was one of the best on record! (Almost 2000 registrations, about 400 peak attendance, don't know how many unique.) Excellent banter in the live comments, including from our speakers but also many others. A dream come true.
 
@@ -8,7 +8,7 @@ Audience was one of the best on record! (Almost 2000 registrations, about 400 pe
 
 ## Location?
 
-Preference given to Western Europe, as the timezone makes the conference time reasonable for most of the world. It's also close to a lot of our organizers and probably speakers. Cheaper places, such as Portugal, Czech Republic, and Malta would also be preferred.
+Preference given to Western Europe, as the timezone makes the conference time reasonable for most of the world. It's also close to a lot of our organizers and probably speakers. Cheaper places, such as Portugal, Czech Republic, and Malta would also be preferred. Ideally easy to travel to, with several nonstop/one-stop flights per day from most major cities in US and Asia, and decent train service from elsewhere in Europe. Bonus points for having a language at least somewhat close to one most in-person attendees are likely to speak.
 
 Should also have an online stream, i.e., hybrid format. StreamYard worked great for online. Someone should be in the/each room, monitoring the online version for questions from the audience, at least during Q&A, and maybe important comments during the presentation (like "we can't hear you").
 
@@ -42,17 +42,19 @@ Time slot length(s) TBD, but probably well under an hour, as it's difficult to h
 
 At least 5-10 minutes reserved at the end for live Q&A if at all possible.
 
-Between these two factors, probably about half an hour of content, including probable length of any live coding.  Please rehearse _with a clock_ and figure out how long it's likely to take you.
+Between these two factors, probably about half an hour of content, including probable length of any live coding.  Speakers (especially those fairly new to conference speaking) should be advised to rehearse _with a clock_ and figure out how long it's likely to take them.
 
 Talks MUST END ON TIME.  (Reserving Q&A time helps with this.)  We should have some system in place to ensure that speakers know that their time is running out, and cut them off if they run over too much.  A minute or two over, we can deal with, and early is no problem (especially if in person).  Much more than a minute or two over, though, is disrespectful to not only their own audience, but also the _next_ speaker and _their_ audience, by cutting into their between-talks time.  This can even ripple further down the schedule, if it causes the next speaker to _start_ late enough that _they_ end late.  (Been there, had to rush my talk to avoid doing that, burned the T-shirt.)
 
 ### If we have it in person
 
-No pre-recorded talks!  If a speaker suddenly can't do it, but we have multiple tracks, people will at least have another alternative (or more).  We _could_ possibly have backup speakers, or some kind of activity, ready to fill in for speakers who suddenly can't make it (come down sick, emergency at home, etc.), or have extreme technical difficulties.  If we absolutely have to leave a timeslot empty, if it's in-person that's another opportunity for Hallway Track, so not that big a deal.
+No pre-recorded talks!  If a speaker suddenly can't do it, but we have multiple tracks, people will at least have another alternative (or more).  We _could_ possibly have backup speakers, or some kind of activity, ready to fill in for speakers who suddenly can't make it (come down sick, emergency at home, etc.), or have extreme technical difficulties.  If we absolutely have to leave a timeslot totally empty, if it's in-person that's another opportunity for Hallway Track, so not that big a deal.
 
 ### If we have it online
 
 _Planning_ to do a pre-recorded talk is strongly discouraged, but having a pre-recorded version _available_ to the organizers in case the presenter has sudden technical difficulties or whatever, is _encouraged_.  In either case, the speaker must still do live Q&A afterward if at all practical, even if they're limited to the text-chat.  (This will also discourage just blowing it off for minor difficulties.)
+
+If we absolutely have to leave a timeslot totally empty (see "in person" above), but it's still online-only, or at least *mostly* online, then we have a bit of a problem.  We could possibly be prepared to have some kind of panel discussion, Ask Me Anything (solo, series of solos, or en masse), etc.  "Dead air" leads to people wandering off and possibly not coming back.
 
 ## Conference Duration
 
@@ -68,11 +70,9 @@ Talks should be a reasonably consistent length; exceptions could be made for a m
 
 Devise two or more different conference tracks: novices over here, intermediary/advanced over there etc. (If not different rooms/streams, at least talks should be tagged with a level, and we should have enough novice-level stuff that they can get good value out of the conf.)
 
-Book the in situ facilities. Rent projectors. Obtain recording equipment. Negotiate the DJs and the road crew. Remove the brown M&Ms. ;-)
+Decide on levels of sponsorship, i.e., what they get for how much money. Put together sponsorship brochure. Try to get some corporate sponsorships. Figure out how much we're likely to get by the time bills are due. Book facilities. Write up a CfP, and post it somewhere very visible but not too expensive, like PaperCall, Sessionize, etc. Reach out to prospective speakers, especially minorities. Rent projectors. Obtain recording equipment. Negotiate the DJs and the road crew. Remove the brown M&Ms. ;-)
 
 ## Speakers
-
-COVID-19 proof of full vaccination/immunization is non-negotiable. Must have if intending to attend in person.
 
 NO requirement for prior speaking experience!
 
@@ -80,7 +80,7 @@ Speakers should ideally be available for the entire conference, not just "drive-
 
 ### Diversity
 
-All-inclusive. Prefer to have representatives from all corners of the world, all walks of life, all ages, etc. Try to reach out specifically to women and minorities (relative to the dev industry, not any given nation or world population).
+All-inclusive. Prefer to have representatives from all corners of the world, all walks of life, all ages, etc. Try to reach out specifically to women and minorities (relative to the dev industry, not any given nation or world population), both individuals and communities, and do so *early*.
 
 ### Perks
 
@@ -94,7 +94,7 @@ All-inclusive. Prefer to have representatives from all corners of the world, all
 
 ## Attendees
 
-COVID-19 proof of full vaccination/immunization is non-negotiable. Must have if intending to attend in person.
+COVID-19 proof of full vaccination/immunization is non-negotiable. Must have if intending to attend in person. (*Maybe* substitute negative test from within the prior week?) Should still mask and distance. Applies to speakers too, and even organizers. All this is ass-u-me'ing the pandemic is still a thing.
 
 Need to reach out to junior devs who might not have heard of TDD, or why they should GAF about it.
 
@@ -102,7 +102,7 @@ Again, try to reach out to women and minorities; probably best achieved via cont
 
 ## Other Activities
 
-- Workshops? Maybe an "Intro to TDD" workshop for newbies, _before_ the conf, and some workshops _after_ to practice some advanced techniques spoken about?
+- Workshops? Maybe an "Intro to TDD" workshop for newbies, _before_ the conf, and some workshops _after_ to practice some advanced/unusual techniques spoken about?
 
 - Party?  (With maybe some remote attendance somehow, for those attending the conf remotely?)
 
