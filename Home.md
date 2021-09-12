@@ -12,7 +12,7 @@ Preference given to Western Europe, as the timezone makes the conference time re
 
 Should also have an online stream, i.e., hybrid format. StreamYard worked great for online. Someone should be in the/each room, monitoring the online version for questions from the audience, at least during Q&A, and maybe important comments during the presentation (like "we can't hear you").
 
-Question: do we want to allow _remote_ presentations, if we have the conf in hybrid mode?  Maybe it could be a separate track, since it won't need a physical room?  Could devote a physical room to watching it, though, with one person typing in questions, to save bandwidth.
+Question: do we want to allow _remote_ presentations, if we have the conf in hybrid mode? Maybe it could be a separate track, since it won't need a physical room? Could devote a physical room to watching it, though, with one person typing in questions, to save bandwidth.
 
 ## Dates
 
@@ -42,19 +42,19 @@ Time slot length(s) TBD, but probably well under an hour, as it's difficult to h
 
 At least 5-10 minutes reserved at the end for live Q&A if at all possible.
 
-Between these two factors, probably about half an hour of content, including probable length of any live coding.  Speakers (especially those fairly new to conference speaking) should be advised to rehearse _with a clock_ and figure out how long it's likely to take them.
+Between these two factors, probably about half an hour of content, including probable length of any live coding. Speakers (especially those fairly new to conference speaking) should be advised to rehearse _with a clock_ and figure out how long it's likely to take them.
 
-Talks MUST END ON TIME.  (Reserving Q&A time helps with this.)  We should have some system in place to ensure that speakers know that their time is running out, and cut them off if they run over too much.  A minute or two over, we can deal with, and early is no problem (especially if in person).  Much more than a minute or two over, though, is disrespectful to not only their own audience, but also the _next_ speaker and _their_ audience, by cutting into their between-talks time.  This can even ripple further down the schedule, if it causes the next speaker to _start_ late enough that _they_ end late.  (Been there, had to rush my talk to avoid doing that, burned the T-shirt.)
+Talks MUST END ON TIME. (Reserving Q&A time helps with this.) We should have some system in place to ensure that speakers know that their time is running out, and cut them off if they run over too much. A minute or two over, we can deal with, and early is no problem (especially if in person). Much more than a minute or two over, though, is disrespectful to not only their own audience, but also the _next_ speaker and _their_ audience, by cutting into their between-talks time. This can even ripple further down the schedule, if it causes the next speaker to _start_ late enough that _they_ end late. (Been there, had to rush my talk to avoid doing that, burned the T-shirt.)
 
 ### If we have it in person
 
-No pre-recorded talks!  If a speaker suddenly can't do it, but we have multiple tracks, people will at least have another alternative (or more).  We _could_ possibly have backup speakers, or some kind of activity, ready to fill in for speakers who suddenly can't make it (come down sick, emergency at home, etc.), or have extreme technical difficulties.  If we absolutely have to leave a timeslot totally empty, if it's in-person that's another opportunity for Hallway Track, so not that big a deal.
+No pre-recorded talks! If a speaker suddenly can't do it, but we have multiple tracks, people will at least have another alternative (or more). We _could_ possibly have backup speakers, or some kind of activity, ready to fill in for speakers who suddenly can't make it (come down sick, emergency at home, etc.), or have extreme technical difficulties. If we absolutely have to leave a timeslot totally empty, if it's in-person that's another opportunity for Hallway Track, so not that big a deal.
 
 ### If we have it online
 
-_Planning_ to do a pre-recorded talk is strongly discouraged, but having a pre-recorded version _available_ to the organizers in case the presenter has sudden technical difficulties or whatever, is _encouraged_.  In either case, the speaker must still do live Q&A afterward if at all practical, even if they're limited to the text-chat.  (This will also discourage just blowing it off for minor difficulties.)
+_Planning_ to do a pre-recorded talk is strongly discouraged, but having a pre-recorded version _available_ to the organizers in case the presenter has sudden technical difficulties or whatever, is _encouraged_. In either case, the speaker must still do live Q&A afterward if at all practical, even if they're limited to the text-chat. (This will also discourage just blowing it off for minor difficulties.)
 
-If we absolutely have to leave a timeslot totally empty (see "in person" above), but it's still online-only, or at least *mostly* online, then we have a bit of a problem.  We could possibly be prepared to have some kind of panel discussion, Ask Me Anything (solo, series of solos, or en masse), etc.  "Dead air" leads to people wandering off and possibly not coming back.
+If we absolutely have to leave a timeslot totally empty (see "in person" above), but it's still online-only, or at least *mostly* online, then we have a bit of a problem. We could possibly be prepared to have some kind of panel discussion, Ask Me Anything (solo, series of solos, or en masse), etc. "Dead air" leads to people wandering off and possibly not coming back.
 
 ## Conference Duration
 
@@ -76,7 +76,7 @@ Decide on levels of sponsorship, i.e., what they get for how much money. Put tog
 
 NO requirement for prior speaking experience!
 
-Speakers should ideally be available for the entire conference, not just "drive-by" (arrive, speak, leave).  All the more important if in-person, so people can pester them, er, I mean, ask them questions in Hallway Track.
+Speakers should ideally be available for the entire conference, not just "drive-by" (arrive, speak, leave). All the more important if in-person, so people can pester them, er, I mean, ask them questions in Hallway Track.
 
 ### Diversity
 
@@ -84,7 +84,7 @@ All-inclusive. Prefer to have representatives from all corners of the world, all
 
 ### Perks
 
-- Free admission to the conference -- at least all days of talks, possibly also workshops if we have them.  This is pretty much standard, but sometimes not, especially on tight budget.
+- Free admission to the conference -- at least all days of talks, possibly also workshops if we have them. This is pretty much standard, but sometimes not, especially on tight budget.
 
 - Swag? T-shirts, stickers, something more unique, maybe something especially appropriate (like what, I don't know)?
 
@@ -104,13 +104,13 @@ Again, try to reach out to women and minorities; probably best achieved via cont
 
 - Workshops? Maybe an "Intro to TDD" workshop for newbies, _before_ the conf, and some workshops _after_ to practice some advanced/unusual techniques spoken about?
 
-- Party?  (With maybe some remote attendance somehow, for those attending the conf remotely?)
+- Party? (With maybe some remote attendance somehow, for those attending the conf remotely?)
 
 - Prize drawing?
 
 ## Funding
 
-- We want to keep ticket prices low. Maybe not free (at least for in-person), as that encourages people to sign up but blow it off and skew our numbers, but single or double digits dollars/euros.  If multi-day, and/or we have workshops, might have separate pricing for days, specific workshops, etc.
+- We want to keep ticket prices low. Maybe not free (at least for in-person), as that encourages people to sign up but blow it off and skew our numbers, but single or double digits dollars/euros. If we can get decent sponsorship, could do something like "online is five euros, in-person is twenty", maybe even free/10 or whatever. If multi-day, and/or we have workshops, might have separate pricing for days, specific workshops, etc. On the other claw, let's not over-complicate it.
 
 - Corporate sponsorships! Chase companies that talk big about software quality. Software quality consultancies, or consultancies with reputations for quality.
 
